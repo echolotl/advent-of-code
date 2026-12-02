@@ -12,3 +12,15 @@ path = "src/day1/one.rs"
 [[bin]]
 name = "1-2"
 path = "src/day1/two.rs"
+
+[[bin]]
+name = "2-1"
+path = "src/day2/one.rs"
+
+[[bin]]
+name = "2-1a"
+path = "src/day2/one_readitwrong.rs"
+
+[[bin]]
+name = "2-2"
+path = "src/day2/two.rs"
