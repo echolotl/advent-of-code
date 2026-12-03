@@ -24,3 +24,11 @@ path = "src/day2/one_readitwrong.rs"
 [[bin]]
 name = "2-2"
 path = "src/day2/two.rs"
+
+[[bin]]
+name = "3-1"
+path = "src/day3/one.rs"
+
+[[bin]]
+name = "3-2"
+path = "src/day3/two.rs"
