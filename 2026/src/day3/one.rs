@@ -1,15 +1,15 @@
-use std::fs::read_to_string;
+use std::{collections::HashSet, fs::read_to_string};
 
 fn main() {
     let file = read_to_string("./input/day3.txt").unwrap();
-    let mut trees: Vec<(usize, usize)> = vec![];
+    let mut trees: HashSet<(usize, usize)> = HashSet::new();
     let lines = file.lines().into_iter();
     let mut squares = 0;
 
     for (y, line) in lines.enumerate() {
         for (x, char) in line.char_indices() {
             if char == '#' {
-                trees.push((x, y));
+                trees.insert((x, y));
             }
         }
     }

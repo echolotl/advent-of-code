@@ -32,3 +32,7 @@ path = "src/day3/one.rs"
 [[bin]]
 name = "3-2"
 path = "src/day3/two.rs"
+
+[[bin]]
+name = "3-2a"
+path = "src/day3/twoa.rs"
